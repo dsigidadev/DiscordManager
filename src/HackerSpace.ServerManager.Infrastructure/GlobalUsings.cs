@@ -1,0 +1,1 @@
+﻿global using HackerSpace.ServerManager.Domain.Entities;
